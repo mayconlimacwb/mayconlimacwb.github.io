@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mayconlimacwb.github.io/sitemap.xml
